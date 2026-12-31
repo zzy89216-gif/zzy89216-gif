@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="SCHALE developer file — zzy" width="100%">
+<img src="assets/banner.svg" alt="zzy — Android and Minecraft Java developer" width="100%">
 
 # zzy
 
-**Independent developer · Open-source contributor · Minecraft player**
-
-Building things that last.
+Student and independent developer. I build Android apps, mostly around Minecraft Java.
 
 **留住原点，探索未来。**
 
@@ -18,46 +16,50 @@ Building things that last.
 
 ---
 
-## 01 // PROFILE
+## 01 // ABOUT
 
-> SCHALE · Sensei · Kivotos — a digital file kept outside the classroom.
+`FILE NO. 001 · SCHALE`
 
-I'm **zzy**, a student and independent developer.
+Most of my time goes into one project: getting Minecraft Java to run well on Android phones, and keeping that experience stable release after release. I also contribute fixes to other open-source projects when I run into real bugs.
 
-I work on Android apps, the Minecraft Java ecosystem, and open-source projects. What matters to me is whether a project solves a real problem, can be maintained over time, and is worth keeping around. I'd rather turn an idea into something people can actually use than stack up buzzwords.
+Outside of code, I play Minecraft and I'm into anime and ACGN culture — that part shows up in how my projects look, not in how they work.
 
-Rational, long-term, with a little romance.
-
-- **Who I am** — Student / independent developer / Minecraft player / ACGN fan
-- **What I work on** — Android · Kotlin · Java · Rust · open source · AI agents · Minecraft Java
-- **How I work** — Build independently, maintain for the long run, keep iterating
+- **Currently** — Maintaining ZyNova, working on its Rust edition
+- **Working with** — Kotlin · Java · Rust · Android · GitHub Actions
+- **Interested in** — Launchers, graphics renderers, AI agents and tooling
 
 ---
 
-## 02 // CURRENT OPERATIONS
+## 02 // PROJECTS
 
 ### ZyNova Launcher
 
 **[github.com/zzy89216-gif/ZyNova](https://github.com/zzy89216-gif/ZyNova)** · [Website](https://zynova-launcher.pages.dev)
 
-An Android launcher for Minecraft Java, built on top of [ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) with its own direction, feature set, and maintenance roadmap. It is not an official ZalithLauncher2 project, and it was not written from scratch — it stands on upstream work, and says so plainly.
+An Android launcher for Minecraft Java. It's built on [ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) — not an official ZalithLauncher2 project, and not written from scratch. It has its own features, direction, and release cycle, and it says plainly where the upstream work ends and mine begins.
 
-Currently focused on:
+| | |
+| --- | --- |
+| Latest stable | **28.9.0** (test builds in between) |
+| Installs | **6,000+** estimated cumulative installs across distribution channels — an estimate, not an exact count. GitHub downloads alone were at 1,059 as of 31 Dec 2026 |
+| Price | Free, no ads. That's the point of the project |
+| Docs | Website and documentation in Chinese, English, and Japanese, kept in sync with each release |
+| Current focus | Java runtime on Android, graphics renderer support, the plugin system, AI tooling, performance and stability |
 
-- The Android experience
-- The Minecraft Java runtime
-- Graphics renderer support
-- AI agents and tooling
-- A plugin ecosystem
-- Performance and stability
+### Other projects
 
-Free, with no ads. The latest stable release is **28.9.0**, with test builds in between. Estimated cumulative installs: **6,000+** — an estimate based on distribution and download records across channels, not an exact GitHub count.
-
-| Project | File | Status |
+| Project | What it is | Status |
 | --- | --- | --- |
-| [ZyNova](https://github.com/zzy89216-gif/ZyNova) | Android launcher for Minecraft Java | Stable 28.9.0 · actively maintained |
+| [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | The official Rust edition of ZyNova, moving engine pieces over to Rust a bit at a time | v0.2.8 · not yet verified on a real device |
 | [AethelZero](https://github.com/zzy89216-gif/AethelZero) | A vertically layered dimension mod | In development · preparing for release |
-| [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | The official Rust edition of ZyNova, moving engine pieces to Rust step by step | v0.2.8 · not yet verified on a real device |
+
+### Upstream contributions
+
+Fixes of mine that have been merged into other projects:
+
+- **ZalithLauncher2** — path traversal fix, PR #2484
+- **[FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher/pull/2132)** — one-click download picked the wrong mod loader, PR #2132
+- **RAGFlow** — PDF parsing could produce zero chunks, PR #24432
 
 ---
 
@@ -72,21 +74,20 @@ Free, with no ads. The latest stable release is **28.9.0**, with test builds in 
 ![AI Agent](https://img.shields.io/badge/AI%20Agent-123a6d?style=for-the-badge)
 ![Minecraft Java](https://img.shields.io/badge/Minecraft%20Java-62B47A?style=for-the-badge)
 
-Tools I actually use — no claims of mastery.
+What I actually use day to day. Still learning Rust.
 
 ---
 
-## 04 // PRINCIPLES
+## 04 // HOW I WORK
 
-- **Context first, fewer steps.** — Understand the situation before asking the user to do one more thing.
-- **Built for the long run.** — A project should still make sense several versions from now.
-- **Open source, open possibilities.** — Open code invites review and contribution, and gives a project a second life.
-- **Function before looks.** — Good design matters, but not at the cost of breaking what works.
-- **Keep improving, keep building.** — Small steps, verified, shipped steadily.
+- Ship in small steps and check things on a real device before calling them fixed.
+- Say plainly what's mine and what's upstream. No dressing up borrowed work.
+- Free means free. ZyNova has no ads and isn't getting any.
+- Docs and the website move with the release, in all three languages, not whenever I get around to it.
 
 ---
 
-## 05 // ACTIVITY LOG
+## 05 // ACTIVITY
 
 <div align="center">
 
@@ -97,10 +98,6 @@ Tools I actually use — no claims of mastery.
 ---
 
 <div align="center">
-
-### End of file
-
-**留住原点，探索未来。**
 
 © 2026 zzy
 
