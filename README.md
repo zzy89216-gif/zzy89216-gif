@@ -1,16 +1,16 @@
 <p align="center"><img src="assets/banner.svg" alt="zzy" width="100%"></p>
 
 <p align="center">
-  <a href="https://github.com/zzy89216-gif/ZyNova"><img alt="ZyNova" src="https://img.shields.io/badge/ZyNova-Android_Launcher-7c5cff?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/zzy89216-gif/AethelZero"><img alt="AethelZero" src="https://img.shields.io/badge/AethelZero-Minecraft_Mod-2ea44f?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/zzy89216-gif/zynova-Rust"><img alt="zynova-Rust" src="https://img.shields.io/badge/zynova--Rust-Rust_Edition-dea584?style=for-the-badge&logo=rust&logoColor=white"></a>
+  <a href="https://github.com/zzy89216-gif/ZyNova"><img alt="ZyNova 安卓启动器" src="https://img.shields.io/badge/ZyNova-%E5%AE%89%E5%8D%93%E5%90%AF%E5%8A%A8%E5%99%A8-7c5cff?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/zzy89216-gif/AethelZero"><img alt="AethelZero 维度模组" src="https://img.shields.io/badge/AethelZero-%E7%BB%B4%E5%BA%A6%E6%A8%A1%E7%BB%84-2ea44f?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/zzy89216-gif/zynova-Rust"><img alt="zynova-Rust 版" src="https://img.shields.io/badge/zynova--Rust-Rust%20%E7%89%88-dea584?style=for-the-badge&logo=rust&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <img alt="Followers" src="https://img.shields.io/github/followers/zzy89216-gif?style=for-the-badge&logo=github&label=Followers">
-  <img alt="ZyNova stars" src="https://img.shields.io/github/stars/zzy89216-gif/ZyNova?style=for-the-badge&logo=github&label=ZyNova%20Stars">
-  <img alt="ZyNova downloads" src="https://img.shields.io/github/downloads/zzy89216-gif/ZyNova/total?style=for-the-badge&logo=github&label=ZyNova%20Downloads">
-  <img alt="ZyNova release" src="https://img.shields.io/github/v/release/zzy89216-gif/ZyNova?style=for-the-badge&logo=github&label=ZyNova%20Release">
+  <img alt="关注者" src="https://img.shields.io/github/followers/zzy89216-gif?style=for-the-badge&logo=github&label=%E5%85%B3%E6%B3%A8%E8%80%85">
+  <img alt="ZyNova 星标" src="https://img.shields.io/github/stars/zzy89216-gif/ZyNova?style=for-the-badge&logo=github&label=ZyNova%20%E6%98%9F%E6%A0%87">
+  <img alt="ZyNova 下载" src="https://img.shields.io/github/downloads/zzy89216-gif/ZyNova/total?style=for-the-badge&logo=github&label=ZyNova%20%E4%B8%8B%E8%BD%BD">
+  <img alt="ZyNova 版本" src="https://img.shields.io/github/v/release/zzy89216-gif/ZyNova?style=for-the-badge&logo=github&label=ZyNova%20%E7%89%88%E6%9C%AC">
 </p>
 
 ## 你好，我是 zzy 👋
@@ -21,27 +21,19 @@
 - **AethelZero（断界回廊）** — 垂直分层维度模组，5 大群系、3 大 Boss，准备发布中。
 - **zynova-Rust** — ZyNova 官方 Rust 版，引擎小块逐步迁 Rust，未发新版、未真机验证。
 
-## Hi, I'm zzy 👋
+## 项目
 
-I build a Minecraft: Java Edition launcher, a dimension mod, and a Rust migration. Real data only — anything unverified is labeled as such.
-
-- **ZyNova** — Android launcher for Minecraft: Java Edition. Free, no ads. Stable 28.9.0, test builds ongoing. Estimated 6,000+ cumulative installs across channels (estimate, not a GitHub count).
-- **AethelZero** — A vertically stratified dimension mod with 5 biomes and 3 bosses, in preparation for release.
-- **zynova-Rust** — The official Rust edition of ZyNova, migrating engine pieces to Rust step by step.
-
-## 项目 / Projects
-
-| 项目 Project | 说明 Description | 状态 Status |
+| 项目 | 说明 | 状态 |
 | --- | --- | --- |
-| [ZyNova](https://github.com/zzy89216-gif/ZyNova) | Android Minecraft Java 版启动器 · Android launcher | 正式版 28.9.0 · Stable |
-| [AethelZero](https://github.com/zzy89216-gif/AethelZero) | 断界回廊维度模组 · Dimension mod | 开发中 · In development |
-| [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | ZyNova 官方 Rust 版 · Official Rust edition | v0.2.8 · 未真机 |
+| [ZyNova](https://github.com/zzy89216-gif/ZyNova) | Android Minecraft Java 版启动器 | 正式版 28.9.0 |
+| [AethelZero](https://github.com/zzy89216-gif/AethelZero) | 断界回廊维度模组 | 开发中 |
+| [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | ZyNova 官方 Rust 版 | v0.2.8 · 未真机 |
 
 <p align="center">
-  <a href="https://zynova-launcher.pages.dev"><img alt="Website" src="https://img.shields.io/badge/Website-zynova--launcher.pages.dev-0969da?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://b23.tv/MZfxrsz"><img alt="Bilibili" src="https://img.shields.io/badge/Bilibili-ZyNova-00a1d6?style=for-the-badge&logo=bilibili&logoColor=white"></a>
+  <a href="https://zynova-launcher.pages.dev"><img alt="官网" src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-zynova--launcher.pages.dev-0969da?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://b23.tv/MZfxrsz"><img alt="哔哩哔哩" src="https://img.shields.io/badge/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9-ZyNova-00a1d6?style=for-the-badge&logo=bilibili&logoColor=white"></a>
 </p>
 
-<p align="center"><img alt="Star history" src="https://api.star-history.com/svg?repos=zzy89216-gif/ZyNova&type=Date" width="640"></p>
+<p align="center"><img alt="星标历史" src="https://api.star-history.com/svg?repos=zzy89216-gif/ZyNova&type=Date" width="640"></p>
 
-<p align="center">为想玩的人而作 · Built for people who want to play</p>
+<p align="center">为想玩的人而作</p>
