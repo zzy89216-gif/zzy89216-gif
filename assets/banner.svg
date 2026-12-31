@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="zzy - Android and Minecraft Java developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="zzy — Android 与 Minecraft Java 开发者">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#eaf6ff"/>
@@ -15,10 +15,10 @@
   <circle cx="1035" cy="92" r="58" fill="none" stroke="#2ea6ff" stroke-opacity="0.35" stroke-width="2"/>
   <circle cx="1035" cy="92" r="38" fill="none" stroke="#123a6d" stroke-opacity="0.25" stroke-width="2"/>
   <path d="M1035 34v116M977 92h116" stroke="#2ea6ff" stroke-opacity="0.28" stroke-width="2"/>
-  <text x="84" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="19" letter-spacing="5" fill="#2a7fc4">SCHALE · FILE NO. 001</text>
-  <text x="82" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" fill="#123a6d">zzy</text>
-  <text x="86" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#335577">Android developer · Minecraft Java · Open source</text>
+  <text x="84" y="92" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="19" letter-spacing="5" fill="#2a7fc4">SCHALE · 档案编号 001</text>
+  <text x="82" y="168" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="76" font-weight="700" fill="#123a6d">zzy</text>
+  <text x="86" y="206" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="21" fill="#335577">Android 开发者 · Minecraft Java · 开源</text>
   <rect x="86" y="228" width="520" height="3" fill="url(#line)"/>
-  <text x="86" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#4a6b8a">留住原点，探索未来。</text>
-  <text x="1116" y="260" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="15" letter-spacing="2" fill="#7aa6c7">ZYNOVA 28.9.0 · 6,000+ EST. INSTALLS</text>
+  <text x="86" y="260" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="20" fill="#4a6b8a">留住原点，探索未来。</text>
+  <text x="1116" y="260" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" letter-spacing="2" fill="#7aa6c7">ZyNova 28.9.0 正式版 · 28.9.3 测试版</text>
 </svg>
