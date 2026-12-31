@@ -1,69 +1,67 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="SCHALE // Developer Archive — zzy" width="100%">
+<img src="assets/banner.svg" alt="夏莱开发者档案 — zzy" width="100%">
 
 # zzy
 
-**Independent Developer · Open Source Contributor · Minecraft Enthusiast**
+**独立开发者 · 开源贡献者 · Minecraft 玩家**
 
-Building things that last.
+做能长久用的东西。
 
-留住原点，探索未来。
+**留住原点，探索未来。**
 
-*Stay True to the Origin, Explore the Future.*
-
-[![GitHub followers](https://img.shields.io/github/followers/zzy89216-gif?style=for-the-badge&logo=github&label=Followers&color=123a6d)](https://github.com/zzy89216-gif)
-[![ZyNova stars](https://img.shields.io/github/stars/zzy89216-gif/ZyNova?style=for-the-badge&logo=github&label=ZyNova%20Stars&color=2ea6ff)](https://github.com/zzy89216-gif/ZyNova)
-[![ZyNova release](https://img.shields.io/github/v/release/zzy89216-gif/ZyNova?style=for-the-badge&logo=github&label=ZyNova%20Release&color=123a6d)](https://github.com/zzy89216-gif/ZyNova/releases)
+[![关注者](https://img.shields.io/github/followers/zzy89216-gif?style=for-the-badge&logo=github&label=%E5%85%B3%E6%B3%A8%E8%80%85&color=123a6d)](https://github.com/zzy89216-gif)
+[![ZyNova 星标](https://img.shields.io/github/stars/zzy89216-gif/ZyNova?style=for-the-badge&logo=github&label=ZyNova%20%E6%98%9F%E6%A0%87&color=2ea6ff)](https://github.com/zzy89216-gif/ZyNova)
+[![ZyNova 版本](https://img.shields.io/github/v/release/zzy89216-gif/ZyNova?style=for-the-badge&logo=github&label=ZyNova%20%E7%89%88%E6%9C%AC&color=123a6d)](https://github.com/zzy89216-gif/ZyNova/releases)
 
 </div>
 
 ---
 
-## 01 // PROFILE ARCHIVE
+## 01 // 个人档案
 
-> `SCHALE` · `Sensei` · `Kivotos` — a small archive, kept outside the classroom.
+> 夏莱 · 老师 · 基沃托斯 —— 一份放在教室之外的数字档案。
 
-I'm **zzy**, an independent developer and student.
+我是 **zzy**，一名学生，也是一名独立开发者。
 
-I focus on Android applications, the Minecraft: Java Edition ecosystem, and open-source projects. I care less about stacking technology names, and more about whether a project solves a real problem, can be maintained over time, and still has value years later.
+我专注于 Android 应用、Minecraft Java 生态与开源项目。我更在意项目是否真正解决问题、是否能够持续维护，以及是否具有长期价值。不追求堆砌技术名词，而是希望把想法逐渐变成真正可用的产品。
 
-Rationalism, long-termism, and a little romanticism: turn ideas, step by step, into products people can actually use.
+理性主义、长期主义，再带一点浪漫主义。
 
-- **Identity** — Student / Independent Developer / Minecraft Player / ACGN Enthusiast
-- **Direction** — Android · Kotlin · Java · Rust · Open Source · AI Agent · Minecraft Java
-- **Way of working** — Independent development, long-term maintenance, continuous iteration
+- **身份** —— 学生 / 独立开发者 / Minecraft 玩家 / ACGN 爱好者
+- **方向** —— Android · Kotlin · Java · Rust · 开源项目 · AI Agent · Minecraft Java
+- **方式** —— 独立开发、长期维护、持续迭代
 
 ---
 
-## 02 // CURRENT OPERATIONS
+## 02 // 当前行动
 
-### ZyNova Launcher
+### ZyNova 启动器
 
-**[github.com/zzy89216-gif/ZyNova](https://github.com/zzy89216-gif/ZyNova)** · [Website](https://zynova-launcher.pages.dev)
+**[github.com/zzy89216-gif/ZyNova](https://github.com/zzy89216-gif/ZyNova)** · [官网](https://zynova-launcher.pages.dev)
 
-An Android launcher for Minecraft: Java Edition, deeply developed on top of [ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2), with its own product direction, feature system, and maintenance roadmap. ZyNova is **not** an official ZalithLauncher2 project, and it is not built from zero — it stands on upstream work, with attribution kept clear.
+一个基于 [ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) 深度开发的 Android Minecraft Java 启动器，拥有独立的产品定位、功能体系与持续维护的开发路线。它不是 ZalithLauncher2 官方项目，也不是从零开发，站在上游工作之上，归属标注清楚。
 
-Current focus:
+当前关注：
 
-- Android platform experience
-- Minecraft Java runtime environment
-- Graphics renderer adaptation
-- AI Agent and tool systems
-- Plugin extension ecosystem
-- Performance and stability
+- Android 平台体验
+- Minecraft Java 运行环境
+- 图形渲染器适配
+- AI Agent 与工具系统
+- 插件扩展生态
+- 性能优化与稳定性
 
-Free, with no ads. Stable release **28.9.0**; test builds continue from there. Estimated **6,000+ cumulative installs** across distribution channels — an estimate from channel records, not a GitHub count.
+绝对免费、无广告。最新正式版 **28.9.0**，测试版持续迭代。预计累计装机量 **6,000+**，是按各渠道分发与下载记录作出的估算，不是 GitHub 精确统计。
 
-| Project | Archive | Status |
+| 项目 | 档案 | 状态 |
 | --- | --- | --- |
-| [ZyNova](https://github.com/zzy89216-gif/ZyNova) | Android Minecraft Java launcher | Stable 28.9.0 · actively maintained |
-| [AethelZero](https://github.com/zzy89216-gif/AethelZero) | Vertically stratified dimension mod | In development · preparing for release |
-| [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | Official Rust edition of ZyNova, engine pieces migrating to Rust | v0.2.8 · not yet device-verified |
+| [ZyNova](https://github.com/zzy89216-gif/ZyNova) | Android Minecraft Java 启动器 | 正式版 28.9.0 · 持续维护 |
+| [AethelZero 断界回廊](https://github.com/zzy89216-gif/AethelZero) | 垂直分层维度模组 | 开发中 · 准备发布 |
+| [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | ZyNova 官方 Rust 版，引擎小块逐步迁 Rust | v0.2.8 · 未真机验证 |
 
 ---
 
-## 03 // TECHNOLOGY SYSTEM
+## 03 // 技术系统
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -74,42 +72,35 @@ Free, with no ads. Stable release **28.9.0**; test builds continue from there. E
 ![AI Agent](https://img.shields.io/badge/AI%20Agent-123a6d?style=for-the-badge)
 ![Minecraft Java](https://img.shields.io/badge/Minecraft%20Java-62B47A?style=for-the-badge)
 
-Tools I actually build with — listed as directions, not as claims of mastery.
+实际在用的工具与方向，不包装成精通。
 
 ---
 
-## 04 // DEVELOPMENT PHILOSOPHY
+## 04 // 开发理念
 
-- **Context First. Less Steps.** — Understand the context before adding another step for the user.
-- **Build for the Long Term.** — A project should still make sense after the next release, and the one after that.
-- **Open Source, Open Possibilities.** — Open code invites review, contribution, and second lives.
-- **Functionality over Appearance.** — Looks matter, but never at the cost of something that works.
-- **Keep Improving, Keep Building.** — Small, verified improvements, shipped continuously.
+- **先看上下文，少走步骤。** —— 先理解场景，再决定要不要给用户多加一步。
+- **为长期而建。** —— 项目在下一个版本、下下个版本之后，依然说得通。
+- **开源，开放可能。** —— 开放代码邀请审查、贡献，也给项目第二次生命。
+- **功能先于外观。** —— 好看重要，但不能以弄坏能用的东西为代价。
+- **持续改进，持续建设。** —— 小步、验证过、持续发布。
 
 ---
 
-## 05 // ACTIVITY RECORD
+## 05 // 行动记录
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=zzy89216-gif&show_icons=true&hide_border=true&bg_color=ffffff&title_color=123a6d&icon_color=2ea6ff&text_color=335577" alt="GitHub Stats" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zzy89216-gif&layout=compact&hide_border=true&bg_color=ffffff&title_color=123a6d&text_color=335577" alt="Top Languages" height="165">
-
-<img src="https://streak-stats.demolab.com?user=zzy89216-gif&hide_border=true&background=ffffff&ring=2ea6ff&fire=2ea6ff&currStreakLabel=123a6d" alt="Contribution Streak" height="165">
+<img src="https://streak-stats.demolab.com?user=zzy89216-gif&hide_border=true&background=ffffff&ring=2ea6ff&fire=2ea6ff&currStreakLabel=123a6d&locale=zh_Hans" alt="连续贡献记录" height="165">
 
 </div>
 
-<sub>If a stats card fails to load, the archive above remains the record.</sub>
-
 ---
 
 <div align="center">
 
-### END OF RECORD
+### 档案结束
 
-**Stay True to the Origin, Explore the Future.**
-
-留住原点，探索未来。
+**留住原点，探索未来。**
 
 © 2026 zzy
 
