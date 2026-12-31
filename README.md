@@ -40,7 +40,7 @@ An Android launcher for Minecraft Java. It's built on [ZalithLauncher2](https://
 
 | | |
 | --- | --- |
-| Latest stable | **28.9.0** (test builds in between) |
+| Latest stable | **28.9.0** · latest test build **28.9.3** |
 | Installs | **6,000+** estimated cumulative installs across distribution channels — an estimate, not an exact count. GitHub downloads alone were at 1,059 as of 31 Dec 2026 |
 | Price | Free, no ads. That's the point of the project |
 | Docs | Website and documentation in Chinese, English, and Japanese, kept in sync with each release |
@@ -51,7 +51,7 @@ An Android launcher for Minecraft Java. It's built on [ZalithLauncher2](https://
 | Project | What it is | Status |
 | --- | --- | --- |
 | [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | The official Rust edition of ZyNova, moving engine pieces over to Rust a bit at a time | v0.2.8 · not yet verified on a real device |
-| [AethelZero](https://github.com/zzy89216-gif/AethelZero) | A vertically layered dimension mod | In development · preparing for release |
+| [AethelZero](https://github.com/zzy89216-gif/AethelZero) | A vertically layered dimension mod | **0.3.0** pre-release · Fabric / NeoForge 1.21.1 |
 
 ### Upstream contributions
 
