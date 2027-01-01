@@ -50,8 +50,8 @@
 
 | 项目 | 是什么 | 状态 |
 | --- | --- | --- |
-| [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | ZyNova 的官方 Rust 版，把引擎一块一块往 Rust 迁 | v0.2.8 · 未真机验证 · 尚未同步上游 28.9.5 |
-| [AethelZero](https://github.com/zzy89216-gif/AethelZero) | 纵向分层的维度模组 | **0.4.0** 预发布 · Fabric / NeoForge 1.21.1 · 未真机验证 |
+| [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | ZyNova 的官方 Rust 版，把引擎一块一块往 Rust 迁 | v0.2.8 · 未真机验证 · vendored 已同步上游 28.9.5，尚未发新版 |
+| [AethelZero](https://github.com/zzy89216-gif/AethelZero) | 纵向分层的维度模组 | **0.5.0** 预发布 · Fabric / NeoForge 1.21.1 · 未真机验证 |
 
 ### 给上游的贡献
 
