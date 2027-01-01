@@ -40,8 +40,8 @@
 
 | | |
 | --- | --- |
-| 当前版本 | 正式版 **28.9.5** · 测试版 28.9.6（Discord 游戏状态实验性，未真机验证） |
-| 装机量 | 各渠道预计累计装机量 **6,000+**，这是估算、不是精确统计；仅 GitHub 下载量截至 2027 年 1 月 1 日为 1,168 次（徽章显示约 1.2k） |
+| 当前版本 | 正式版 **28.9.9** |
+| 装机量 | 各渠道预计累计装机量 **6,000+**，这是估算、不是精确统计 |
 | 价格 | 免费、无广告。这是这个项目的初衷，不会变 |
 | 文档 | 官网与文档提供中文、英文、日文三语，每次发版同步更新 |
 | 当前重点 | 安卓上的 Java 运行时、图形渲染器支持、插件系统、AI 工具、性能与稳定性 |
@@ -50,17 +50,19 @@
 
 | 项目 | 是什么 | 状态 |
 | --- | --- | --- |
-| [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | ZyNova 的官方 Rust 版，把引擎一块一块往 Rust 迁 | v0.2.8 · 未真机验证 · vendored 已同步上游 28.9.5，尚未发新版 |
+| [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | ZyNova 的官方 Rust 版，把引擎一块一块往 Rust 迁 | v0.2.8 · 实验性 · 尚未发新版 · 未真机验证 |
 | [AethelZero](https://github.com/zzy89216-gif/AethelZero) | 纵向分层的维度模组 | **0.5.0** 预发布 · Fabric / NeoForge 1.21.1 · 未真机验证 |
 
 ### 给上游的贡献
 
-已经合并进其他项目的修复：
+近期已经合并进其他项目的修复（4 条）：
 
-- **ZalithLauncher2** — 路径穿越修复，PR #2484，堵住整合包与 JRE 解压写出目标目录的风险
 - **[FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher/pull/2132)** — 一键下载选错模组加载器，PR #2132，避免装错加载器的模组
-- **RAGFlow** — PDF 解析可能产出零个分块，PR #24432，让问答分块不再静默丢失
+- **[RAGFlow](https://github.com/infiniflow/ragflow/pull/24432)** — PDF 解析可能产出零个分块，PR #24432，让问答分块不再静默丢失
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/pull/8013)** — 监听分支被删时同步应报错而非误读默认分支，PR #8013，避免把错误内容同步进来
+- **[XMCL](https://github.com/Voxelum/x-minecraft-launcher/pull/1970)** — 跨卷重命名触发 EXDEV 时改走复制，PR #1970，避免 Agent 历史记录写入失败
+
+更早还有一条：**[ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2/pull/2484)** 路径穿越修复，PR #2484，堵住整合包与 JRE 解压写出目标目录的风险。
 
 ---
 
