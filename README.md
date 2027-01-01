@@ -50,17 +50,17 @@
 
 | 项目 | 是什么 | 状态 |
 | --- | --- | --- |
-| [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | ZyNova 的官方 Rust 版，把引擎一块一块往 Rust 迁 | v0.2.8 · 尚未真机验证 |
-| [AethelZero](https://github.com/zzy89216-gif/AethelZero) | 纵向分层的维度模组 | **0.4.0** 预发布 · Fabric / NeoForge 1.21.1 |
+| [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | ZyNova 的官方 Rust 版，把引擎一块一块往 Rust 迁 | v0.2.8 · 未真机验证 · 尚未同步上游 28.9.5 |
+| [AethelZero](https://github.com/zzy89216-gif/AethelZero) | 纵向分层的维度模组 | **0.4.0** 预发布 · Fabric / NeoForge 1.21.1 · 未真机验证 |
 
 ### 给上游的贡献
 
 已经合并进其他项目的修复：
 
-- **ZalithLauncher2** — 路径穿越修复，PR #2484
-- **[FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher/pull/2132)** — 一键下载选错模组加载器，PR #2132
-- **RAGFlow** — PDF 解析可能产出零个分块，PR #24432
-- **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/pull/8013)** — PR #8013 已合并
+- **ZalithLauncher2** — 路径穿越修复，PR #2484，堵住整合包与 JRE 解压写出目标目录的风险
+- **[FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher/pull/2132)** — 一键下载选错模组加载器，PR #2132，避免装错加载器的模组
+- **RAGFlow** — PDF 解析可能产出零个分块，PR #24432，让问答分块不再静默丢失
+- **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/pull/8013)** — 监听分支被删时同步应报错而非误读默认分支，PR #8013，避免把错误内容同步进来
 
 ---
 
@@ -98,10 +98,4 @@
 
 ---
 
-<div align="center">
-
-© 2027 zzy
-
-</div>
-
-> 更新提醒：本仓库更新（发版、版本或项目状态变化）时，记得同步更新 zhou 的 GitHub 个人主页（`zzy89216-gif/zzy89216-gif` Profile README）。
+<div align="center">© 2027 zzy · 留住原点，探索未来。</div>
