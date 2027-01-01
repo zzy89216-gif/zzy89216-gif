@@ -40,7 +40,7 @@
 
 | | |
 | --- | --- |
-| 当前版本 | 正式版 **28.9.0** · 最新测试版 **28.9.5** |
+| 当前版本 | 正式版 **28.9.5** |
 | 装机量 | 各渠道预计累计装机量 **6,000+**，这是估算、不是精确统计；仅 GitHub 下载量截至 2026 年 12 月 31 日为 1,059 次 |
 | 价格 | 免费、无广告。这是这个项目的初衷，不会变 |
 | 文档 | 官网与文档提供中文、英文、日文三语，每次发版同步更新 |
@@ -51,7 +51,7 @@
 | 项目 | 是什么 | 状态 |
 | --- | --- | --- |
 | [zynova-Rust](https://github.com/zzy89216-gif/zynova-Rust) | ZyNova 的官方 Rust 版，把引擎一块一块往 Rust 迁 | v0.2.8 · 尚未真机验证 |
-| [AethelZero](https://github.com/zzy89216-gif/AethelZero) | 纵向分层的维度模组 | **0.3.0** 预发布 · Fabric / NeoForge 1.21.1 |
+| [AethelZero](https://github.com/zzy89216-gif/AethelZero) | 纵向分层的维度模组 | **0.4.0** 预发布 · Fabric / NeoForge 1.21.1 |
 
 ### 给上游的贡献
 
@@ -60,6 +60,7 @@
 - **ZalithLauncher2** — 路径穿越修复，PR #2484
 - **[FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher/pull/2132)** — 一键下载选错模组加载器，PR #2132
 - **RAGFlow** — PDF 解析可能产出零个分块，PR #24432
+- **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/pull/8013)** — PR #8013 已合并
 
 ---
 
@@ -99,7 +100,7 @@
 
 <div align="center">
 
-© 2026 zzy
+© 2027 zzy
 
 </div>
 
