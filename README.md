@@ -102,3 +102,5 @@
 © 2026 zzy
 
 </div>
+
+> 更新提醒：本仓库更新（发版、版本或项目状态变化）时，记得同步更新 zhou 的 GitHub 个人主页（`zzy89216-gif/zzy89216-gif` Profile README）。
